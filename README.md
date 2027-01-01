@@ -15,8 +15,7 @@ LOIC is for educational purposes only, intended to help server owners develop a 
 
 GET THE BINARIES!
 
-Requires Microsoft .NET Framework 3.5 Service Pack 1, available at:
-http://www.microsoft.com/downloads/en/details.aspx?FamilyID=ab99342f-5d1a-413d-8319-81da479ab0d7&displaylang=en
+Requires Microsoft .NET Framework 4.0 or later (this Simplified Chinese build targets .NET Framework 4.0).
 
 ## HOW TO RUN ON LINUX / MACOSX
 
