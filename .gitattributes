@@ -25,6 +25,7 @@
 src/packages/** linguist-vendored
 
 # GitHub Linguist: keep language statistics focused on C# source code.
+*.cs                            linguist-detectable=true
 Help/**                         linguist-documentation
 src/bin/**                      linguist-generated
 src/obj/**                      linguist-generated
