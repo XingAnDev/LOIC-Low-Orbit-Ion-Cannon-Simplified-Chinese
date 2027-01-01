@@ -26,11 +26,11 @@ namespace LOIC
 				// IRC
 				if(s.ToLowerInvariant() == "/hivemind") {
 					hive = true;
-					ircserver = cmdLine[count + 1]; //if no server entered let it crash
+					ircserver = cmdLine[count + 1]; // if no server entered let it crash
 					try {ircport = cmdLine[count + 2];}
-					catch(Exception) {ircport = "6667";} //default
+					catch (Exception) {ircport = "6667";} // default
 					try {ircchannel = cmdLine[count + 3];}
-					catch(Exception) {ircchannel = "#loic";} //default
+					catch (Exception) {ircchannel = "#loic";} // default
 				}
 
 				count++;
