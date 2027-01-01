@@ -1,0 +1,13 @@
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\bin\Release\LOIC.exe.config
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\bin\Release\LOIC.exe
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\bin\Release\LOIC.pdb
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\bin\Release\IRC.pdb
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\obj\Release\LOIC.csprojResolveAssemblyReference.cache
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\obj\Release\LOIC.frmEZGrab.resources
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\obj\Release\LOIC.frmMain.resources
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\obj\Release\LOIC.frmEULA.resources
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\obj\Release\LOIC.frmWtf.resources
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\obj\Release\LOIC.Properties.Resources.resources
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\obj\Release\LOIC.csproj.GenerateResource.Cache
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\obj\Release\LOIC.exe
+D:\Desktop\Workspace\Coding\C#\LOIC-master\src\obj\Release\LOIC.pdb
