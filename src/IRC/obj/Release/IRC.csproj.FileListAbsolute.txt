@@ -1,5 +1,0 @@
-D:\Desktop\Workspace\Coding\C#\LOIC-master\src\bin\Release\IRC.dll
-D:\Desktop\Workspace\Coding\C#\LOIC-master\src\bin\Release\IRC.pdb
-D:\Desktop\Workspace\Coding\C#\LOIC-master\src\IRC\obj\Release\IRC.csprojResolveAssemblyReference.cache
-D:\Desktop\Workspace\Coding\C#\LOIC-master\src\IRC\obj\Release\IRC.dll
-D:\Desktop\Workspace\Coding\C#\LOIC-master\src\IRC\obj\Release\IRC.pdb
